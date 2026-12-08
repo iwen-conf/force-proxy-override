@@ -229,6 +229,8 @@ describe("applyForceProxy", () => {
     assert.ok(config.rules.indexOf("DOMAIN-SUFFIX,grok.com,Grok Bot") >= 0);
     assert.ok(config.rules.indexOf("DOMAIN-SUFFIX,x.ai,Grok Bot") >= 0);
     assert.equal(config["proxy-groups"][0].name, "Grok Bot");
+    assert.equal(config["proxy-groups"][0].icon, CONFIG.icon);
+    assert.ok(String(CONFIG.icon).indexOf("icon.png") >= 0);
     assert.equal(config["find-process-mode"], "strict");
   });
 

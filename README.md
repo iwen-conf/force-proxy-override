@@ -59,7 +59,7 @@ JS 覆写管路由关，并且会自动挑出口组。入口关要在客户端�
 
 然后会：
 
-- 建一个策略组 `Grok Bot`，默认选中刚挑到的出口
+- 建一个策略组 `Grok Bot`（带 [Grok Bot 图标](https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png)），默认选中刚挑到的出口
 - 把 Grok Bot 进程规则和 grok.com / x.ai 域名规则插到规则表最前面
 - 删掉同域名的旧规则，避免被「国内直连」抢走
 - 打开域名嗅探（应用直连 IP 时仍能按域名匹配）
@@ -88,6 +88,8 @@ domainSuffix: ["grok.com", "x.ai"], // 后缀，含子域
 processName: ["Grok Bot"],          // macOS 进程名
 processNameRegex: ["(?i)Grok Bot"],
 outbound: "",                       // 留空自动挑；也可写死组名
+icon: "https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png",
+
 rejectQuic: false,                         // true = 这些域名的 UDP/443 改走 TCP
 enableSniffer: true,
 allowDirectFallback: false,                // true = 强制代理组末尾加 DIRECT

@@ -31,6 +31,7 @@ var CONFIG = {
   processNameRegex: ["(?i)Grok Bot"],
   outbound: "",
   groupName: "Grok Bot",
+  icon: "https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png",
   rejectQuic: true,
   enableSniffer: true,
   allowDirectFallback: false,
@@ -66,6 +67,7 @@ function mergeOpt(opt) {
     processNameRegex: opt.processNameRegex || [],
     outbound: opt.outbound || "",
     groupName: opt.groupName || "Grok Bot",
+    icon: opt.icon || "",
     rejectQuic: !!opt.rejectQuic,
     enableSniffer: opt.enableSniffer !== false,
     allowDirectFallback: !!opt.allowDirectFallback,
@@ -199,6 +201,7 @@ function ensureForceGroup(config, outbound, opt) {
     type: "select",
     proxies: unique(names),
   };
+  if (opt.icon) group.icon = opt.icon;
 
   var idx = -1;
   for (var k = 0; k < groups.length; k++) {

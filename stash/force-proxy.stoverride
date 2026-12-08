@@ -5,6 +5,7 @@ desc: |-
   策略组「Grok Bot」用 include-all 拉全部节点；第一项会成为默认出口。
 author: iwen-conf
 homepage: https://github.com/iwen-conf/force-proxy-override
+icon: https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png
 category: 分流
 
 find-process-mode: strict
@@ -12,6 +13,7 @@ find-process-mode: strict
 proxy-groups:
   - name: Grok Bot
     type: select
+    icon: https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png
     include-all: true
     exclude-filter: "(?i)直连|漏网|兜底|拦截|广告|DIRECT|REJECT|Traffic|Expire|流量|到期"
 

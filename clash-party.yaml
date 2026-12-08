@@ -6,6 +6,7 @@ find-process-mode: strict
 +proxy-groups:
   - name: Grok Bot
     type: select
+    icon: https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png
     include-all: true
     exclude-filter: "(?i)直连|漏网|兜底|拦截|广告|DIRECT|REJECT|Traffic|Expire|流量|到期"
 

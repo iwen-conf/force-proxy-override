@@ -2,6 +2,7 @@
 #!desc=Grok Bot.app 以及 grok.com / x.ai 强制走 PROXY，不开全局。PROXY 必须是真实出国策略。
 #!category=分流
 #!homepage=https://github.com/iwen-conf/force-proxy-override
+#!icon=https://cdn.jsdelivr.net/gh/iwen-conf/force-proxy-override@main/icon.png
 
 [Rule]
 AND,((DOMAIN-SUFFIX,grok.com),(PROTOCOL,UDP),(DST-PORT,443)),REJECT
